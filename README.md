@@ -1,16 +1,35 @@
-## Hi there 👋
+# Good morning, I'm Taco811
 
-<!--
-**Taco811/Taco811** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building cool things on the internet. Product engineer.
 
-Here are some ideas to get you started:
+I'm a product engineer. Weekend hacker. Writing from Stockholm.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 🗣️ Learning Greek & Spanish
+- 🌱 Learning Hindi and Ukrainian
+
+## Random fact
+
+- ⚡ I prefer tabs, but I will not fight you about it.
+
+## These days
+
+- 🧪 Exploring side projects
+- 📚 Learning Haskell and Kotlin
+
+## Things I build with
+
+- `Rust`
+- `OCaml`
+- `TypeScript, React & Node.js`
+- `SQL & PostgreSQL`
+- `TypeScript & Node.js`
+- `Python & Flask`
+
+## Off-screen
+
+- Never far from podcasts
+- Weekends are for side projects and long walks
+
+_Have a good one!_
